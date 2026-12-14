@@ -3,6 +3,16 @@ entries:
   neohoods-portal-chart:
   - apiVersion: v2
     appVersion: 2.0.0
+    created: "2026-12-14T11:51:02.16649641Z"
+    description: A Helm chart for deploying NeoHoods portal app
+    digest: 416775b254a49663399ff34c16baec928353e58cddc303fba3dab6bb2dee9486
+    name: neohoods-portal-chart
+    type: application
+    urls:
+    - https://github.com/neohoods/neoportal-helm/releases/download/neohoods-portal-chart-0.2.641/neohoods-portal-chart-0.2.641.tgz
+    version: 0.2.641
+  - apiVersion: v2
+    appVersion: 2.0.0
     created: "2026-12-13T17:50:00.231744065Z"
     description: A Helm chart for deploying NeoHoods portal app
     digest: 4082eb2f044d611c21dabbd7de60b700aef1ecd9211d33f5e80032d99cbfc436
@@ -9943,4 +9953,4 @@ entries:
     urls:
     - https://github.com/neohoods/neoportal-helm/releases/download/neohoods-portal-chart-0.1.64/neohoods-portal-chart-0.1.64.tgz
     version: 0.1.64
-generated: "2026-12-13T17:50:00.233344765Z"
+generated: "2026-12-14T11:51:02.169326418Z"
