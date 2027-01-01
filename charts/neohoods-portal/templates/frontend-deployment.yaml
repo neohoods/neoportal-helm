@@ -55,6 +55,10 @@ spec:
               value: {{ .Values.frontend.env.UMAMI_SCRIPT_URL | default "" | quote }}
             - name: UMAMI_WEBSITE_ID
               value: {{ .Values.frontend.env.UMAMI_WEBSITE_ID | default "" | quote }}
+            - name: POSTHOG_KEY
+              value: {{ .Values.frontend.env.POSTHOG_KEY | default "" | quote }}
+            - name: POSTHOG_HOST
+              value: {{ .Values.frontend.env.POSTHOG_HOST | default "" | quote }}
           ports:
             - name: http-server
               containerPort: 80

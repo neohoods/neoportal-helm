@@ -510,6 +510,9 @@ frontend:
     UMAMI_ENABLED: "false"
     UMAMI_SCRIPT_URL: ""
     UMAMI_WEBSITE_ID: ""
+    # PostHog session replay (consent-based; the project key is public). Empty = off, nobody is asked.
+    POSTHOG_KEY: ""
+    POSTHOG_HOST: "https://eu.i.posthog.com"
   # Hostname -> tenant slug : `/` et redirection post-login hub → `/tenants/<slug>/residents` (DOMAIN_TENANT_MAP_JSON).
   # Déprécié en doublon de tenants.ingress : les hosts déclarés sous tenants.ingress.<slug>.host sont fusionnés automatiquement ;
   # ce map sert à ajouter des hosts sans Ingress dédié ou à surcharger une entrée.
